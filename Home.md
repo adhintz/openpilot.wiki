@@ -26,7 +26,7 @@ reboot
 ```
 Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's right knee. Then plug the EON into the Panda and wait a while. While flashing, the EON will flash blue.
 
-Now you're ready to install the Giraffe and Panda in the Giraffe. Turn the Giraffe's switch 1 to off. Plug the Panda in to the Giraffe. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the Giraffe into the now empty receptacle on the built-in camera, and then plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides.](https://community.comma.ai/wiki/index.php/Installing_EON)
+Now you're ready to install the Giraffe and Panda in the Giraffe. Turn the Giraffe's switch 1 to off. Plug the Panda in to the Giraffe. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the Giraffe into the now empty receptacle on the built-in camera, and then plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides](https://community.comma.ai/wiki/index.php/Installing_EON) and plug your EON into the Panda.
 
 ### How to use OpenPilot
 
@@ -35,3 +35,18 @@ To enable it, turn on adaptive cruise control (ACC) and OpenPilot will steer. Th
 * It will not steer under 7 miles per hour. When resuming from below 7 mph, be careful as the steering can be erratic. I'll hopefully fix this in a future release.
 * Driver monitoring is not always great because the van is wide. This will hopefully be fixed by Comma in a future release. For now, you can periodically adjust the ACC speed to reset the driver monitoring timer and pre-warning.
 * ACC will do stop-and-go. If you're stopped for longer than 2 seconds, tap the gas pedal to start moving again.
+
+There's currently a bug, likely stale messages sent, with either Panda or OpenPilot that causes it to sometimes not work on Chrysler/etc cars. This problem manifests by OpenPilot appearing to work, but not actually automatically turning the wheel. I'll hopefully find and fix the issue in the future. Until then, here's a work-around to ensure that it works every time you drive:
+1. reboot the EON and leave it not plugged in to the Panda
+2. turn on the car (panda gets power) and let it run for 10 seconds
+3. turn off the car, and then open the door and close the door (so that the Panda loses power)
+4. turn on the car and let it run for a few seconds
+5. plug in the EON to the Panda
+6. Go for a drive, etc :)
+7. when your drive is over, unplug your EON and wait several seconds
+8. turn off the car
+Steps 2 and 3 are likely optional, but do what works for you.
+
+### Notice
+
+This is still in a hobbyist not-consumer state. No warranty. It might damage your car (mine has not been damaged yet) and it might cause a crash (I have not crashed yet). So please be careful and you assume the risk yourself.
