@@ -14,3 +14,24 @@ You'll need these to run OpenPilot:
 * EON which [you can buy from Comma's store here.](https://comma.ai/shop/products/eon-gold-dashcam-devkit/?ref=11)
 * Panda, either grey or white is fine, [you can buy a Panda from Comma's store here.](https://comma.ai/shop/products/panda-obd-ii-dongle/?ref=11)
 * custom Giraffe. The Giraffes on the Comma store will not work on your car. You can email me at drew@overt.org and I'll mail you one, probably for free.  Alternatively, if you're familiar with electronics and can solder, you can [follow my guide here for building one.](https://github.com/adhintz/neo/tree/master/giraffe/chrysler) 
+
+### How to install 
+
+First, [follow the usual guide to install OpenPilot on your EON.](https://community.comma.ai/wiki/index.php/Installing_OpenPilot_on_the_EON) Then you'll need to switch your version of OpenPilot over to my fork. To do this, SSH in to your EON and run
+```
+cd /data/
+mv openpilot openpilot.backup
+git pull https://github.com/adhintz/openpilot.git
+reboot
+```
+Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's right knee. Then plug the EON into the Panda and wait a while. While flashing, the EON will flash blue.
+
+Now you're ready to install the Giraffe and Panda in the Giraffe. Turn the Giraffe's switch 1 to off. Plug the Panda in to the Giraffe. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the Giraffe into the now empty receptacle on the built-in camera, and then plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides.](https://community.comma.ai/wiki/index.php/Installing_EON)
+
+### How to use OpenPilot
+
+To enable it, turn on adaptive cruise control (ACC) and OpenPilot will steer. The car's stock ACC will control the gas and brakes. Be careful coming up on stopped cars because ACC's radar will not always detect them. Limitations:
+* Sharp turns are not always handled. For now it's best on straight freeways.
+* It will not steer under 7 miles per hour. When resuming from below 7 mph, be careful as the steering can be erratic. I'll hopefully fix this in a future release.
+* Driver monitoring is not always great because the van is wide. This will hopefully be fixed by Comma in a future release. For now, you can periodically adjust the ACC speed to reset the driver monitoring timer and pre-warning.
+* ACC will do stop-and-go. If you're stopped for longer than 2 seconds, tap the gas pedal to start moving again.
