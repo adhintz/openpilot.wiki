@@ -37,7 +37,7 @@ To enable it, turn on adaptive cruise control (ACC) and OpenPilot will steer. Th
 * ACC will do stop-and-go. If you're stopped for longer than 2 seconds, tap the gas pedal to start moving again.
 * Panda-level safety checks are not yet implemented, so be careful and use it at your own risk. If something goes wrong, press the brake and you can over-power the steering wheel.
 
-There's currently a bug, likely stale messages sent, with either Panda or OpenPilot that causes it to sometimes not work on Chrysler/etc cars. This problem manifests by OpenPilot appearing to work, but not actually automatically turning the wheel. I'll hopefully find and fix the issue in the future. Until then, here's a work-around to ensure that it works every time you drive:
+(Note: The bug described here is mostly fixed, so the below 8 steps are typically not needed. However I'll keep the instructions here in case you run into future issues.) There's currently a bug, likely stale messages sent, with either Panda or OpenPilot that causes it to sometimes not work on Chrysler/etc cars. This problem manifests by OpenPilot appearing to work, but not actually automatically turning the wheel. I'll hopefully find and fix the issue in the future. Until then, here's a work-around to ensure that it works every time you drive:
 1. reboot the EON and leave it not plugged in to the Panda
 2. turn on the car (panda gets power) and let it run for 10 seconds
 3. turn off the car, and then open the door and close the door (so that the Panda loses power)
@@ -51,3 +51,5 @@ Steps 2 and 3 are likely optional, but do what works for you.
 ### Notice
 
 This is still in a hobbyist not-consumer state. No warranty. It might damage your car (mine has not been damaged yet) and it might cause a crash (I have not crashed yet). So please be careful and you assume the risk yourself.
+
+Currently OpenPilot on Chrysler is not as reliable or well-tuned as it is on some other cars, such as Honda and Toyota. However it's a work-in-progress and I've been making improvements.
