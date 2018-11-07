@@ -26,7 +26,7 @@ reboot
 ```
 Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's right knee. Then plug the EON into the Panda and wait a while. While flashing, the EON will flash blue.
 
-Now you're ready to install the Giraffe and Panda in the Giraffe. Turn the Giraffe's switch 1 to off. Plug the Panda in to the Giraffe. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the Giraffe into the now empty receptacle on the built-in camera, and then plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides](https://community.comma.ai/wiki/index.php/Installing_EON) and plug your EON into the Panda.
+Now you're ready to install the Giraffe and Panda in the Giraffe. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides](https://community.comma.ai/wiki/index.php/Installing_EON) and plug your EON into the Panda.
 
 ### How to use OpenPilot
 
