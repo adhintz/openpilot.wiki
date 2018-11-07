@@ -17,7 +17,7 @@ You'll need these to run OpenPilot:
 
 ### How to install 
 
-First, [follow the usual guide to install OpenPilot on your EON.](https://community.comma.ai/wiki/index.php/Installing_OpenPilot_on_the_EON) Then you'll need to switch your version of OpenPilot over to my fork. To do this, SSH in to your EON and run
+First, [follow the usual guide to install OpenPilot on your EON.](https://community.comma.ai/wiki/index.php/Installing_OpenPilot_on_the_EON) Then you'll need to switch your version of OpenPilot over to my fork. To do this, [SSH in to your EON](https://medium.com/@jfrux/comma-eon-getting-connected-with-ssh-3ed6136e4a75) and run
 ```
 cd /data/
 mv openpilot openpilot.backup
