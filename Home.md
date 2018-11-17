@@ -21,7 +21,7 @@ First, [follow the usual guide to install OpenPilot on your EON.](https://commun
 ```
 cd /data/
 mv openpilot openpilot.backup
-git pull https://github.com/adhintz/openpilot.git
+git clone https://github.com/adhintz/openpilot.git
 reboot
 ```
 Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's right knee. Then plug the EON into the Panda and wait a while. While flashing, the EON will flash blue.
