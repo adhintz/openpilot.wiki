@@ -24,9 +24,9 @@ mv openpilot openpilot.backup
 git clone https://github.com/adhintz/openpilot.git
 reboot
 ```
-Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's left knee. Then plug the EON into the Panda and wait a while. While flashing, the Panda will flash blue.
+Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's left knee. If your car is on, turn it off. Then plug the EON into the Panda and wait a while. While flashing, the Panda will flash blue.
 
-Now you're ready to install the Giraffe and Panda in the Giraffe. Remove the Panda from your car's OBD2 port and plug it into the Giraffe. Press the Panda firmly into the Giraffe -- even if it seems like it's in, press a bit harder to ensure it's all the way in. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides](https://community.comma.ai/wiki/index.php/Installing_EON) and plug your EON into the Panda.
+Now you're ready to install the Giraffe and Panda in the Giraffe. Remove the Panda from your car's OBD2 port and plug it into the Giraffe. Press the Panda firmly into the Giraffe -- even if it seems like it's in, press a bit harder to ensure it's all the way in. Before proceeding, ensure that your car is turned off. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides](https://community.comma.ai/wiki/index.php/Installing_EON) and plug your EON into the Panda.
 
 ### How to use OpenPilot
 
