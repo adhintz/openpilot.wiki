@@ -47,8 +47,22 @@ To enable it, turn on adaptive cruise control (ACC) and OpenPilot will steer. Th
 8. turn off the car
 Steps 2 and 3 are likely optional, but do what works for you.
 
-### Notice
+### Disclaimer; Limitation of Liability
 
-This is still in a hobbyist not-consumer state. No warranty. It might damage your car (mine has not been damaged yet) and it might cause a crash (I have not crashed yet). So please be careful and you assume the risk yourself.
+The OpenPilot software and the Giraffe hardware (the "Research Technology") are in a hobbyist, not-consumer state. The Research Technology is provided "as is" without warranty, express or implied of any kind, and Andrew Hintz specifically disclaims all warranties, including but not limited to implied warranties of merchantability, non-infringement or fitness for a particular purpose.  
+
+In no event will Andrew Hintz be liable for any direct, indirect, incidental, consequential, special or any other damages, losses or expenses of any kind arising from or relating to the Research Technology.  In the event applicable law does not permit such limitation or exclusion of liability, the subject limitation or exclusion of liability shall be deemed modified so as to be effective to the greatest extent permitted.
+
+### Notice of Research Technology Status and Potential Harm Caused by Use
+
+Use of the Product may damage your automobile or result in your automobile being involved in an accident and/or crash. So please be careful and you assume the risk yourself.
 
 Currently OpenPilot on Chrysler is not as reliable or well-tuned as it is on some other cars, such as Honda and Toyota. However it's a work-in-progress and I've been making improvements.
+
+### Indemnification
+
+Any user of this Research Technology shall indemnify and hold harmless Andrew Hintz from and against all allegations, claims, actions, suits, demands, damages, liabilities, obligations, losses, settlements, judgments, costs and expenses (including without limitation attorneys’ fees and costs) which arise out of, relate to or result from any use of this Research Technology by user.
+
+**THIS IS ALPHA QUALITY SOFTWARE FOR RESEARCH PURPOSES ONLY. THIS IS NOT A PRODUCT.
+YOU ARE RESPONSIBLE FOR COMPLYING WITH LOCAL LAWS AND REGULATIONS.
+NO WARRANTY EXPRESSED OR IMPLIED.**
