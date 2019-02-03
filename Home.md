@@ -13,18 +13,18 @@ If your Chrysler, Jeep, Dodge, Abarth, Alfa Romeo, Fiat, Lancia, Maserati, or Ra
 You'll need these to run OpenPilot:
 * EON which [you can buy from Comma's store here.](https://comma.ai/shop/products/eon-gold-dashcam-devkit/?ref=11)
 * Panda, either grey or white is fine, [you can buy a Panda from Comma's store here.](https://comma.ai/shop/products/panda-obd-ii-dongle/?ref=11)
-* custom Giraffe. The Giraffes on the Comma store will not work on your car. You can email me at drew@overt.org and I'll mail you one, probably for free.  Alternatively, if you're familiar with electronics and can solder, you can [follow my guide here for building one.](https://github.com/adhintz/neo/tree/master/giraffe/chrysler) 
+* "[FCA Giraffe](https://comma.ai/shop/products/giraffe?ref=11)" from Comma or a simple custom Giraffe from me. For a simple custom giraffe from me, you can email me at drew@overt.org and I'll mail you one, probably for free.  Alternatively, if you're familiar with electronics and can solder, you can [follow my guide here for building one.](https://github.com/adhintz/neo/tree/master/giraffe/chrysler) What's the difference between Comma's FCA giraffe and mine? The Comma giraffe has a similar design to mine, but theirs has a plug for Comma Power and also connects in to the stock LKAS camera. Connecting in to the stock camera with the Comma giraffe makes a nice mount for it and will also allow future code to do auto-high beams.
 
 ### How to install 
 
-First, [follow the usual guide to install OpenPilot on your EON.](https://community.comma.ai/wiki/index.php/Installing_OpenPilot_on_the_EON) Then you'll need to switch your version of OpenPilot over to my fork. To do this, [SSH in to your EON](https://medium.com/@jfrux/comma-eon-getting-connected-with-ssh-3ed6136e4a75) and run
+First, [follow the usual guide to install OpenPilot on your EON.](https://community.comma.ai/wiki/index.php/Installing_OpenPilot_on_the_EON) For now, do not connect the Panda to your EON. Then you'll need to switch your version of OpenPilot over to my fork. To do this, [SSH in to your EON](https://medium.com/@jfrux/comma-eon-getting-connected-with-ssh-3ed6136e4a75) and run
 ```
 cd /data/
 mv openpilot openpilot.backup
 git clone https://github.com/adhintz/openpilot.git
 reboot
 ```
-Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's left knee. If your car is on, turn it off. Then plug the EON into the Panda and wait a while. While flashing, the Panda will flash blue.
+Then you'll need to ensure that your Panda is flashed by my version. To do this, plug the Panda in to your car's OBD2 port, located by the driver's left knee. If your car is on, turn it off. Then plug the EON into the Panda and wait a while. While flashing, the Panda will flash blue. The Panda should now be flashing a slow red light. If it's still flashing a blue or green, give it another minute or two. If you have trouble flashing the Panda to a slow red light, [there are more ideas here](https://community.comma.ai/wiki/index.php/Panda_Flashing).
 
 Now you're ready to install the Giraffe and Panda in the Giraffe. Remove the Panda from your car's OBD2 port and plug it into the Giraffe. Press the Panda firmly into the Giraffe -- even if it seems like it's in, press a bit harder to ensure it's all the way in. Before proceeding, ensure that your car is turned off. Remove the black plastic cover by the rearview mirror. You'll then see wires running to the car's built-in lane-keeping camera. Remove this connector -- can be a bit difficult to remove, try using needle-nose pliers if needed, but be careful not to break it. Plug the wires you just removed into the Giraffe. Then mount the EON on [your windshield following these guides](https://community.comma.ai/wiki/index.php/Installing_EON) and plug your EON into the Panda.
 
