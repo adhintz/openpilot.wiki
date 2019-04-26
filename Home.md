@@ -1,4 +1,4 @@
-# OpenPilot on Chrysler, Jeep, or Dodge
+# OpenPilot on Chrysler, Jeep, or Dodge (FCA)
 
 ### FCA Cars currently supported by OpenPilot 
 * Chrysler Pacifica 2017-19 Hybrid
